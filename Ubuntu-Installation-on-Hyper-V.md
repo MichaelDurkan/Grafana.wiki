@@ -34,7 +34,7 @@ I’m going to use Ubuntu Server 20.04 LTS as my Docker Host. This will be insta
 
 -	Next, we have the Guided Storage Configuration Screen. You can choose to take up the entire disk as default, or else go for a custom storage layout. A wise man once told me that its better to keep your boot, swap, var and root on different partitions. So in this case, I’m going to pick “Custom storage layout”:
 
-![](https://user-images.githubusercontent.com/80047500/110792429-4b37ed00-826b-11eb-98ba-ad5b14129344.png)
+![](https://user-images.githubusercontent.com/80047500/110794917-2729db00-826e-11eb-967f-6e09f2a7823f.png)
  
 -	On the next screen, you need to create your volume groups for boot/swap/var/root. As shown below, I go for the following:
 
@@ -43,15 +43,15 @@ I’m going to use Ubuntu Server 20.04 LTS as my Docker Host. This will be insta
 * var – 40GB
 * root – whatever is left over
 
-![](https://user-images.githubusercontent.com/80047500/110792566-7d494f00-826b-11eb-8cd4-4f00c334ab0c.png)
+![](https://user-images.githubusercontent.com/80047500/110795045-4cb6e480-826e-11eb-86d6-d5ef072a111c.png)
  
 -	Next, you get into Profile setup screen
 
-![](https://user-images.githubusercontent.com/80047500/110792807-c1d4ea80-826b-11eb-8bce-b51371f19975.png)
+![](https://user-images.githubusercontent.com/80047500/110795120-67895900-826e-11eb-92b3-18219603421a.png)
  
 -	Next, you are prompted to install OpenSSH to allow remote access.
 
-![](https://user-images.githubusercontent.com/80047500/110792899-e03ae600-826b-11eb-9f3c-189a131b28f0.png) 
+![](https://user-images.githubusercontent.com/80047500/110795397-b0d9a880-826e-11eb-9169-2a8b1c457241.png)
 
 -	Next, we get to choose to install additional “popular” software. In this case, I’m choosing to install docker as we will need it later to run our Grafana container instance:
 
