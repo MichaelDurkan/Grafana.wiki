@@ -46,19 +46,34 @@ I’m going to use Ubuntu Server 20.04 LTS as my Docker Host. This will be insta
 ![](https://user-images.githubusercontent.com/80047500/110792566-7d494f00-826b-11eb-8cd4-4f00c334ab0c.png)
  
 -	Next, you get into Profile setup screen
+
+![](https://user-images.githubusercontent.com/80047500/110792807-c1d4ea80-826b-11eb-8bce-b51371f19975.png)
  
 -	Next, you are prompted to install OpenSSH to allow remote access.
- 
+
+![](https://user-images.githubusercontent.com/80047500/110792899-e03ae600-826b-11eb-9f3c-189a131b28f0.png) 
 
 -	Next, we get to choose to install additional “popular” software. In this case, I’m choosing to install docker as we will need it later to run our Grafana container instance:
+
+![](https://user-images.githubusercontent.com/80047500/110792971-fb0d5a80-826b-11eb-8533-51cfe00d20c2.png)
  
 -	And finally, we’re installing!! Keep looking at the top where it will say “Install Complete”. You can then reboot.
+
+![](https://user-images.githubusercontent.com/80047500/110793121-2d1ebc80-826c-11eb-9ffa-9858fb28e2e3.png)
  
 -	And we’re in!! As you can see, there are 23 updates that can be installed.
+
+![](https://user-images.githubusercontent.com/80047500/110793204-4162b980-826c-11eb-90c7-51a27fec7953.png)
  
 -	So lets run the command and see what’s there:
+
+![](https://user-images.githubusercontent.com/80047500/110793372-73741b80-826c-11eb-853e-2d64bf7ef9e9.png)
  
 -	All looks good, so lets run the command to upgrade all:
+
+![](https://user-images.githubusercontent.com/80047500/110793467-8edf2680-826c-11eb-8175-5d94a09245aa.png)
  
 -	The updates will complete, and this will also install Docker as we had requested during the initial setup. Lets check to make sure its there by running “sudo docker version”:
+
+![](https://user-images.githubusercontent.com/80047500/110793549-a6b6aa80-826c-11eb-94d5-5219da228531.png)
  
