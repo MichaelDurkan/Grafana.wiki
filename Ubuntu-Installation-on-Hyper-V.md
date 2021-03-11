@@ -1,29 +1,49 @@
 I’m going to use Ubuntu Server 20.04 LTS as my Docker Host. This will be installed as a VM on Hyper-V. There are a few things you need to know for the configuration:
 -	Ubuntu can be installed as either a Gen1 or Gen2 VM on Hyper-V. For the purposes of this demo, I’ll be using Gen2.
 -	Once the VM has been provisioned, you need to turn off Secure Boot, as shown here
+
+![](https://user-images.githubusercontent.com/80047500/110791396-11b2b200-826a-11eb-9526-46463607ba2f.png)
  
 -	Start the VM, and you will be prompted to start the install. 
+
+![](https://user-images.githubusercontent.com/80047500/110791602-4f173f80-826a-11eb-946b-53214356eb88.png)
  
 -	The screen then goes black as it runs the integrity check of the iso
+
+![](https://user-images.githubusercontent.com/80047500/110791687-68b88700-826a-11eb-8e7f-5b236b98b7fa.png)
  
 -	Select your language…..
+
+![](https://user-images.githubusercontent.com/80047500/110791781-84bc2880-826a-11eb-9038-cebd00916c99.png)
  
 -	…..Keyboard layout …… 
+
+![](https://user-images.githubusercontent.com/80047500/110791900-a9b09b80-826a-11eb-8322-170bf320b486.png)
  
 -	Next, add your Network Information. You can also choose to “Continue without network” if you wish
+
+![](https://user-images.githubusercontent.com/80047500/110791984-c1881f80-826a-11eb-9ba4-2c398be20504.png)
  
 -	You then get the option to enter a Proxy Address if you need to:
+
+![](https://user-images.githubusercontent.com/80047500/110792199-fdbb8000-826a-11eb-84e0-649e127801a5.png)
  
 -	And then an Ubuntu Archive Mirror – this can be left as default
- 
+
+![](https://user-images.githubusercontent.com/80047500/110792348-2cd1f180-826b-11eb-939d-d97fd817182b.png) 
 
 -	Next, we have the Guided Storage Configuration Screen. You can choose to take up the entire disk as default, or else go for a custom storage layout. A wise man once told me that its better to keep your boot, swap, var and root on different partitions. So in this case, I’m going to pick “Custom storage layout”:
+
+![](https://user-images.githubusercontent.com/80047500/110792429-4b37ed00-826b-11eb-98ba-ad5b14129344.png)
  
 -	On the next screen, you need to create your volume groups for boot/swap/var/root. As shown below, I go for the following:
-o	boot – 1GB
-o	swap – 2GB
-o	var – 40GB
-o	root – whatever is left over
+
+* boot – 1GB
+* swap – 2GB
+* var – 40GB
+* root – whatever is left over
+
+![](https://user-images.githubusercontent.com/80047500/110792566-7d494f00-826b-11eb-8cd4-4f00c334ab0c.png)
  
 -	Next, you get into Profile setup screen
  
