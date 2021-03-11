@@ -29,3 +29,5 @@
 ![](https://user-images.githubusercontent.com/80047500/110804962-94426e00-8278-11eb-9d56-0745b7a9d393.png)
  
 -	Well hello there beautiful ….. the default username/password is admin/admin, and you will be prompted to change this at first login to something more secure
+
+-	So thats it, we're done right? Wrong .. we now have Grafana running, but now we need to create a DataSource. Thats coming up in the next section!
