@@ -2,35 +2,35 @@ I’m going to use Ubuntu Server 20.04 LTS as my Docker Host. This will be insta
 -	Ubuntu can be installed as either a Gen1 or Gen2 VM on Hyper-V. For the purposes of this demo, I’ll be using Gen2.
 -	Once the VM has been provisioned, you need to turn off Secure Boot, as shown here
 
-![](https://user-images.githubusercontent.com/80047500/110791396-11b2b200-826a-11eb-9526-46463607ba2f.png)
+![](https://user-images.githubusercontent.com/80047500/110793697-d6fe4900-826c-11eb-9298-a9d4e8a4b69d.png)
  
 -	Start the VM, and you will be prompted to start the install. 
 
-![](https://user-images.githubusercontent.com/80047500/110791602-4f173f80-826a-11eb-946b-53214356eb88.png)
+![](https://user-images.githubusercontent.com/80047500/110793866-057c2400-826d-11eb-96f2-60865e8038ca.png)
  
 -	The screen then goes black as it runs the integrity check of the iso
 
-![](https://user-images.githubusercontent.com/80047500/110791687-68b88700-826a-11eb-8e7f-5b236b98b7fa.png)
+![](https://user-images.githubusercontent.com/80047500/110793991-2775a680-826d-11eb-8be7-1fed1a6c79e8.png)
  
 -	Select your language…..
 
-![](https://user-images.githubusercontent.com/80047500/110791781-84bc2880-826a-11eb-9038-cebd00916c99.png)
+![](https://user-images.githubusercontent.com/80047500/110794058-3b210d00-826d-11eb-8e26-b211e2c576cb.png)
  
 -	…..Keyboard layout …… 
 
-![](https://user-images.githubusercontent.com/80047500/110791900-a9b09b80-826a-11eb-8322-170bf320b486.png)
+![](https://user-images.githubusercontent.com/80047500/110794385-9bb04a00-826d-11eb-82a3-27113f3d6442.png)
  
 -	Next, add your Network Information. You can also choose to “Continue without network” if you wish
 
-![](https://user-images.githubusercontent.com/80047500/110791984-c1881f80-826a-11eb-9ba4-2c398be20504.png)
+![](https://user-images.githubusercontent.com/80047500/110794496-b97daf00-826d-11eb-92dc-72b5cd218fa5.png)
  
 -	You then get the option to enter a Proxy Address if you need to:
 
-![](https://user-images.githubusercontent.com/80047500/110792199-fdbb8000-826a-11eb-84e0-649e127801a5.png)
+![](https://user-images.githubusercontent.com/80047500/110794622-d87c4100-826d-11eb-93a3-93287b00f385.png)
  
 -	And then an Ubuntu Archive Mirror – this can be left as default
 
-![](https://user-images.githubusercontent.com/80047500/110792348-2cd1f180-826b-11eb-939d-d97fd817182b.png) 
+![](https://user-images.githubusercontent.com/80047500/110794741-f6e23c80-826d-11eb-9707-fc17028aa7ec.png)
 
 -	Next, we have the Guided Storage Configuration Screen. You can choose to take up the entire disk as default, or else go for a custom storage layout. A wise man once told me that its better to keep your boot, swap, var and root on different partitions. So in this case, I’m going to pick “Custom storage layout”:
 
