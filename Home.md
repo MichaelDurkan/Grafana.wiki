@@ -5,3 +5,5 @@ This is where I will be documenting everything I've learned about Grafana, from 
 [Install Ubuntu 20.04 LTS Server on Hyper-V](https://github.com/MichaelDurkan/Grafana/wiki/Ubuntu-Installation-on-Hyper-V)
 
 [Grafana Docker Image Pull and Setup](https://github.com/MichaelDurkan/Grafana/wiki/Docker-Image-Pull-and-Setup)
+
+[DataSources](https://github.com/MichaelDurkan/Grafana/wiki/Datasources)
