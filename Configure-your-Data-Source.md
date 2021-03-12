@@ -40,3 +40,4 @@
 
 ![](https://user-images.githubusercontent.com/80047500/110938600-045dfc00-832c-11eb-82be-38550094d63f.png)
  
+-	Great, so now we have a working connection between Grafana and InfluxDB. So now we can start creating and importing Dashboards!
