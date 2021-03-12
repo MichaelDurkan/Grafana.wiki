@@ -6,4 +6,4 @@ This is where I will be documenting everything I've learned about Grafana, from 
 
 [Grafana Docker Image Pull and Setup](https://github.com/MichaelDurkan/Grafana/wiki/Docker-Image-Pull-and-Setup)
 
-[DataSources](https://github.com/MichaelDurkan/Grafana/wiki/Datasources)
+[Install InfluxDB to use as a Datasource](https://github.com/MichaelDurkan/Grafana/wiki/Datasources)
